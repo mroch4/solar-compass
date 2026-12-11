@@ -1,11 +1,11 @@
 {
   "files": {
-    "main.css": "/SolarCompass/static/css/main.3120a67b.css",
-    "main.js": "/SolarCompass/static/js/main.7dbefcee.js",
-    "static/media/background.png": "/SolarCompass/static/media/background.390809b025878cf97656.png",
-    "index.html": "/SolarCompass/index.html",
-    "main.3120a67b.css.map": "/SolarCompass/static/css/main.3120a67b.css.map",
-    "main.7dbefcee.js.map": "/SolarCompass/static/js/main.7dbefcee.js.map"
+    "main.css": "/solar-compass/static/css/main.3120a67b.css",
+    "main.js": "/solar-compass/static/js/main.7dbefcee.js",
+    "static/media/background.png": "/solar-compass/background.png",
+    "index.html": "/solar-compass/index.html",
+    "main.3120a67b.css.map": "/solar-compass/static/css/main.3120a67b.css.map",
+    "main.7dbefcee.js.map": "/solar-compass/static/js/main.7dbefcee.js.map"
   },
   "entrypoints": [
     "static/css/main.3120a67b.css",
